@@ -16,9 +16,17 @@ overlay.classList.remove(`hidden`);
 
     }
 
-for (let i = 0 ; i < btnsShowModal.length; i++){
+for (let i = 0 ; i < btnsShowModal.length; i++)
     btnsShowModal[i].addEventListener(`click`,OpenModal);
     btnCloseModal.addEventListener(`click`,CloseModal);
-    overlay.addEventListener(`click`,CloseModal);}
+    overlay.addEventListener(`click`,CloseModal);
 
- 
+    document.addEventListener(`keydown`,function(e){
+        
+    if (e.key===`Escape`){
+        CloseModal();
+    }});
+
+    
+
+    
